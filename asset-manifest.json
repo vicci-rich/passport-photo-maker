@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/passport-photo-maker/static/css/main.a6e0cac6.css",
+    "main.js": "/passport-photo-maker/static/js/main.5d2c99a7.js",
+    "static/js/626.8d59b213.chunk.js": "/passport-photo-maker/static/js/626.8d59b213.chunk.js",
+    "static/js/284.4acfa5f9.chunk.js": "/passport-photo-maker/static/js/284.4acfa5f9.chunk.js",
+    "static/js/453.83ff0b98.chunk.js": "/passport-photo-maker/static/js/453.83ff0b98.chunk.js",
+    "static/media/ort-wasm-simd-threaded.jsep.wasm": "/passport-photo-maker/static/media/ort-wasm-simd-threaded.jsep.ce14fe5a0a12cc7d4389.wasm",
+    "static/media/ort.webgpu.bundle.min.mjs": "/passport-photo-maker/static/media/ort.webgpu.bundle.min.df6fde7cafb27c8d6493.mjs",
+    "static/media/ort.bundle.min.mjs": "/passport-photo-maker/static/media/ort.bundle.min.85c861cc8f83545af3e0.mjs",
+    "index.html": "/passport-photo-maker/index.html",
+    "main.a6e0cac6.css.map": "/passport-photo-maker/static/css/main.a6e0cac6.css.map",
+    "main.5d2c99a7.js.map": "/passport-photo-maker/static/js/main.5d2c99a7.js.map",
+    "626.8d59b213.chunk.js.map": "/passport-photo-maker/static/js/626.8d59b213.chunk.js.map",
+    "284.4acfa5f9.chunk.js.map": "/passport-photo-maker/static/js/284.4acfa5f9.chunk.js.map",
+    "453.83ff0b98.chunk.js.map": "/passport-photo-maker/static/js/453.83ff0b98.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a6e0cac6.css",
+    "static/js/main.5d2c99a7.js"
+  ]
+}
